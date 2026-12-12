@@ -13,3 +13,4 @@ look at her dress, ..?! mustn't stop a child when coming to speak! easy flower h
 notice how the child's mouth is leaked through the dad's head, and script act on left shoulder!
 (who wrote the act, whose tapped - ..?! not all are actors or military!) [some just watch!]
 {notice where the '1' points! - it is meaningless to another, the fate of ones own - future!}
+<shoulder to shoulder, you must let the Animals speak, even if a dog! (and do not cut!)>
