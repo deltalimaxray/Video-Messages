@@ -10,3 +10,5 @@ did you know, Ko Yath - the SMTP POP3 xRFC is designed on me by my father ..?!
 <a href="https://github.com/loadingbadbeat">https://github.com/loadingbadbeat</a>
 
 look at her dress, ..?! mustn't stop a child when coming to speak! easy flower head..
+notice how the child's mouth is leaked through the dad's head, and script act on left shoulder!
+(who wrote the act, whose tapped - ..?! not all are actors or military!) [some just watch!]
