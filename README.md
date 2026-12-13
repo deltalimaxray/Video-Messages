@@ -16,7 +16,7 @@ notice how the child's mouth is leaked through the dad's head, and script act on
 <shoulder to shoulder, you must let the Animals speak, even if a dog! (and do not cut!)>
 
 <img src="https://github.com/deltalimaxray/Video-Messages/blob/main/KoYath.png?raw=true">
-need to pick up! co-up or 4x ..?! (or make our games) #Hardware
+need to pick up! co-up or 4x ..?! (or make our games) #Hardware SEGA (JP) ₻
 
 you could almost see the location I was born, like a Banana Leaf ..?! (not Sichuan)
 should match my lightning strike! #KO 'press' bio-metrix! (squeeze) *activate* | smokin' cue ..?!
