@@ -14,3 +14,6 @@ notice how the child's mouth is leaked through the dad's head, and script act on
 (who wrote the act, whose tapped - ..?! not all are actors or military!) [some just watch!]
 {notice where the '1' points! - it is meaningless to another, the fate of ones own - future!}
 <shoulder to shoulder, you must let the Animals speak, even if a dog! (and do not cut!)>
+
+<img src="https://github.com/deltalimaxray/Video-Messages/blob/main/KoYath.png?raw=true">
+need to pick up! co-up or 4x ..?! (or make our games) #Hardware
