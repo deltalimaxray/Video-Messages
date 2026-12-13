@@ -17,3 +17,5 @@ notice how the child's mouth is leaked through the dad's head, and script act on
 
 <img src="https://github.com/deltalimaxray/Video-Messages/blob/main/KoYath.png?raw=true">
 need to pick up! co-up or 4x ..?! (or make our games) #Hardware
+
+you could almost see the location I was born, like a Banana Leaf ..?! (not Sichuan)
