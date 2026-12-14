@@ -25,5 +25,5 @@ should match my lightning strike! #KO 'press' bio-metrix! (squeeze) *activate* |
 soundtrack, ..?! Vol. 4 The Redemption - Ruff Ryderz ₻ | thatta chain ..?! 
 <a href="https://www.youtube.com/watch?v=DgZBfhIQxqM&list=OLAK5uy_l6J7x2gDhaCkh7QgNFizHfpi-3rBZRhzI">https://www.youtube.com/watch?v=DgZBfhIQxqM</a> | <a href="https://www.youtube.com/watch?v=QWW-Vu-juPk">Jadakiss - ME</a>
 
-"she asks if you're 'a self-shooter,' ..?!" (full well knowing) [if you are; if your not]
-*that palm tree match your, size or your collar ..?! hahahha..
+"she asks if you're 'a self-shooter,' ..?!" (full well knowing) [if you are; if your not] 
+*that palm tree match your, size or your collar ..?! hahahha.. [your respose is Maddy, ..?!]
